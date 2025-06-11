@@ -67,10 +67,19 @@ After organizing the data, navigate to the `example` folder and use the followin
     bash run_variant.sh
     ```
 
-- For the single-cell gene expression prediction task:
+**For the single-cell gene expression prediction task:
+
+1. **Configure the bash script (`run_variant.sh`):**
+   - Set the `model_weights_path` variable to point to your model weights location
+
+2. **Configure the Python script:**
+   - **Line 291**: Fill in the tokenizer path
+   - **Line 295-296**: Fill in the path to your `dataset.pt` file
+
+3. **Start training:**
     ```bash
-    bash run_sc_gene_expression.sh
-    ```
+    bash run_variant.sh
+    
 If you want to perform pretraining on your own dataset, we provide a simplified pretraining pipeline in the `pretrain` folder. The `pretrain` folder contains scripts and configurations that allow you to easily start the pretraining process. Follow these steps:
 
 1. Prepare your dataset for pretraining.
