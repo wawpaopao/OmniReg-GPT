@@ -18,14 +18,20 @@ To experiment applications with OmniReg-GPT, please first run the following comm
 # Clone this repository
 git clone https://github.com/wawpaopao/OmniReg-GPT.git
 cd OmniReg-GPT
-
-
-# Create environment from yaml file
-conda env create -f environment.yaml
+# Quick Setup 
+# Create conda environment
+conda create -n omnireg python=3.8 -y
 
 # Activate environment
 conda activate omnireg
-Ensure that you have properly installed the GPU-supported version of PyTorch for your system.
+
+# Upgrade pip
+pip install --upgrade pip
+
+# Install required packages
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple --trusted-host pypi.tuna.tsinghua.edu.cn \
+    numpy==1.24.3 pandas==2.0.3 h5py==3.11.0 torch==2.0.1 einops==0.6.1 \
+    accelerate==0.22.0 transformers==4.33.0 scikit-learn==1.3.0
 ```
 
 ## Training and Inference
