@@ -19,10 +19,12 @@ To experiment applications with OmniReg-GPT, please first run the following comm
 git clone https://github.com/wawpaopao/OmniReg-GPT.git
 cd OmniReg-GPT
 
-# create 'OmniReg-GPT' conda environment by running the following:
-conda create --name omnireg python=3.8
-conda activate omnireg
 
+# Create environment from yaml file
+conda env create -f environment.yaml
+
+# Activate environment
+conda activate omnireg
 Ensure that you have properly installed the GPU-supported version of PyTorch for your system.
 ```
 
