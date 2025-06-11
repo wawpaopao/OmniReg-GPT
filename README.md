@@ -51,7 +51,18 @@ To use the `example` scripts:
     ```
 After organizing the data, navigate to the `example` folder and use the following commands to start training for the specific tasks:
 
-- For the variant prediction task:
+### Configuration Steps
+
+**For the variant prediction task:**
+
+1. **Configure the bash script (`run_variant.sh`):**
+   - Set the `model_weights_path` variable to point to your model weights location
+
+2. **Configure the Python script:**
+   - **Line 227**: Fill in the tokenizer path
+   - **Line 261-262**: Fill in the path to your `sequence.csv` file
+
+3. **Start training:**
     ```bash
     bash run_variant.sh
     ```
